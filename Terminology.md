@@ -4,6 +4,6 @@ Throughout the system, there a couple of words used so consider this as your dic
 
 **Level:** refers to the different school stages for example Primary school, High school
 
-**Grade:** This is an individual class that constitutes a `Level` for example Primary 1 is a grade in Primary school. 
+**ClassGroup:** This is an individual class that constitutes a `Level` for example Primary 1 is a grade in Primary school. 
 
-**ClassGroup:** This is a sub-unit for a Grade for example Primary One can have Primary One Yellow and Primary One Green. 
+**Stream:** This is a sub-unit for a ClassGroup for example Primary One can have Primary One Yellow and Primary One Green. 
